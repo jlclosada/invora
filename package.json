@@ -1,0 +1,33 @@
+{
+  "name": "invora",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Facturas y presupuestos profesionales en segundos — micro-SaaS frontend-only.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@vueuse/core": "^11.1.0",
+    "@vueuse/motion": "^3.0.3",
+    "html2pdf.js": "^0.10.2",
+    "lucide-vue-next": "^0.454.0",
+    "pinia": "^2.2.4",
+    "vue": "^3.5.12",
+    "vue-router": "^4.4.5",
+    "vue-sonner": "^2.0.9"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.1",
+    "@vitejs/plugin-vue": "^5.1.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10",
+    "vue-tsc": "^2.1.8"
+  }
+}
