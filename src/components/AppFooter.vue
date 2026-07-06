@@ -94,8 +94,22 @@ const socials = [
       >
         <p>© {{ year }} Invora. Hecho con cariño para freelancers y PYMEs.</p>
         <div class="flex gap-5">
-          <a href="#" class="transition hover:text-ink-700">Privacidad</a>
-          <a href="#" class="transition hover:text-ink-700">Términos</a>
+          <RouterLink
+            to="/legal/aviso-legal"
+            class="transition hover:text-ink-700"
+            >Aviso legal</RouterLink
+          >
+          <RouterLink
+            to="/legal/privacidad"
+            class="transition hover:text-ink-700"
+            >Privacidad</RouterLink
+          >
+          <RouterLink to="/legal/terminos" class="transition hover:text-ink-700"
+            >Términos</RouterLink
+          >
+          <RouterLink to="/legal/cookies" class="transition hover:text-ink-700"
+            >Cookies</RouterLink
+          >
         </div>
       </div>
     </div>

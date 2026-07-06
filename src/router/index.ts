@@ -38,6 +38,11 @@ const routes = [
     component: () => import('@/views/PublicInvoiceView.vue'),
     meta: { public: true },
   },
+  {
+    path: '/legal/:doc',
+    name: 'legal',
+    component: () => import('@/views/LegalView.vue'),
+  },
 ];
 
 export const router = createRouter({
